@@ -13,7 +13,7 @@ A Docker image that bundles the tools most commonly needed for automating, confi
 | Tool | Version | Purpose |
 |------|---------|---------|
 | [decK](https://github.com/kong/deck) | 1.71.0 | Declarative configuration management for Kong Gateway (sync, diff, validate configs) |
-| [kongctl](https://github.com/kong/kongctl) | 1.32.0 | Kong control-plane CLI for AI Gateway workflows |
+| [kongctl](https://github.com/kong/kongctl) | 1.33.0 | Kong control-plane CLI for AI Gateway workflows |
 | [yq](https://github.com/mikefarah/yq) | 4.55.1 | YAML/JSON processor — manipulate Kong config files |
 | [jq](https://stedolan.github.io/jq/) | apk | JSON query and transformation |
 | [xh](https://github.com/ducaale/xh) | 0.26.3 | HTTPie-compatible HTTP client (`http`/`https` commands); single static binary — no Python runtime |
@@ -80,7 +80,7 @@ docker build -t kong-helper-tools .
 | Argument | Default | Description |
 |----------|---------|-------------|
 | `DECK_VERSION` | `1.71.0` | decK version to install |
-| `KONGCTL_VERSION` | `1.32.0` | kongctl version to install |
+| `KONGCTL_VERSION` | `1.33.0` | kongctl version to install |
 | `YQ_VERSION` | `4.55.1` | yq version to install |
 | `OPENTOFU_VERSION` | `1.13.12` | OpenTofu version to install |
 | `XH_VERSION` | `0.26.3` | xh version to install |

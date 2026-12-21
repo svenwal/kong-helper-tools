@@ -1,7 +1,7 @@
 FROM alpine:3.24 AS downloader
 
 ARG DECK_VERSION=1.71.0
-ARG KONGCTL_VERSION=v1.32.0
+ARG KONGCTL_VERSION=v1.33.0
 ARG YQ_VERSION=4.55.1
 ARG OPENTOFU_VERSION=1.13.12
 ARG XH_VERSION=0.26.3
@@ -69,7 +69,7 @@ FROM alpine:3.24 AS runtime
 
 LABEL maintainer="Kong Inc."
 LABEL description="Kong Gateway Helper Tools Docker Image"
-LABEL version="3.16"
+LABEL version="3.17"
 
 RUN apk add --no-cache \
     bash \

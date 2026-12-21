@@ -1,11 +1,11 @@
 # Changelog
 
-# [3.16.0.9] - 2026-12-21
+# [3.17.0.0] - 2026-12-21
 
 ### Updates
 
 * Updated deck to 1.71.0
-* Updated kongctl to 1.32.0
+* Updated kongctl to 1.33.0
 * Updated yq to 4.55.1
 * Updated OpenTofu to 1.13.12
 
